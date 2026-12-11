@@ -22,13 +22,17 @@ helloao API는 CORS 헤더를 주지 않아 브라우저에서 직접 부를 수
 
 ## 배포 방법 (GitHub Pages)
 
+이 저장소(`pd15015/Kyspc-bible`)의 `main` 브랜치 루트를 그대로 올리면 됩니다.
+
 ```bash
-# 예: pd15015.github.io 저장소의 kyspc-bible 폴더에 올리는 경우
-mkdir -p kyspc-bible && cp index.html kyspc-bible/
-git add kyspc-bible && git commit -m "KYSPC 성경·주석 자료실" && git push
+cp index.html README.md /경로/Kyspc-bible/
+cd /경로/Kyspc-bible
+git add index.html README.md && git commit -m "KYSPC 성경·주석 자료실" && git push
 ```
 
-주소: `https://pd15015.github.io/<저장소>/kyspc-bible/`
+주소: `https://pd15015.github.io/Kyspc-bible/`
+
+Settings → Pages에서 Source를 `Deploy from a branch` → `main` / `/ (root)`로 한 번 저장해야 켜집니다.
 
 ## 서버 쪽 (Apps Script)
 
